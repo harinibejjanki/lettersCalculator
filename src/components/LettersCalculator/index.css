@@ -1,0 +1,73 @@
+/* Write your code here. */
+.app-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-image: linear-gradient(to right, #93f9b9, #1d976c);
+  font-family: 'Roboto';
+}
+
+.calculator-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+@media screen and (min-width: 768px) {
+  .calculator-container {
+    flex-direction: row;
+    justify-content: space-between;
+    width: 80%;
+  }
+}
+
+.text-section {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.heading {
+  color: #ffffff;
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.label {
+  color: #ffffff;
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.input {
+  border: none;
+  border-radius: 8px;
+  padding: 10px 15px;
+  margin-bottom: 15px;
+  font-size: 14px;
+  outline: none;
+}
+
+.letters-count {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 12px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #219a6f;
+  align-self: flex-start;
+}
+
+.calculator-img {
+  width: 250px;
+  max-width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .calculator-img {
+    width: 400px;
+  }
+}
